@@ -1,1 +1,25 @@
 Impostors list
+
+Item : IMP-001-1
+
+Danger Level: (4)
+
+Rarity: (3)
+
+Codename: The Ribbon
+
+Description: IMP-001-1 is one of the most deadly, because of it's behavior. It will make it's self seem scared, or frightened, to make it easier to group up with a crewmate. After this it will isolate, and completely devour it's victim, only leaving a hand or foot on the floor. Dead giveaways is IMP-001-1s drool, which will make it look like its sweating.
+
+Enter Access Codes... ... ... Access Granted.
+
+Item : IMP-001-2
+
+Danger Level: (5)
+
+Rarity: (4)
+
+Codename: The Reversed Ribbon
+
+Description: IMP-001-2 is a IMP-001-1 sub-mutation. As 001-1 unravels clockwise, 001-2 unravels counterclockwise. 001-2 also has a venom in the teeth of its tongue, which causes necrosis.
+
+Author: Cgplayz#8767
